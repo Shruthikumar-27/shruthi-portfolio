@@ -162,140 +162,154 @@ const storyBooks = {
     academic: [
 
         {
-            leftTitle: "My Academic Beginning 🎓",
+            leftTitle: "My Learning Journey 📚",
             leftContent: `
-                <p>My journey began with a Bachelor of Technology in Information Technology at Global Institute of Engineering and Technology, Ranipet.</p>
+            <p>My academic journey began in LKG and continued through 12th standard, completing 14 years of school education.</p>
 
-                <p>I completed my undergraduate degree between 2022 and 2026, building a foundation in programming, databases and web technologies.</p>
-            `,
+            <p>Throughout these years, I studied in the <strong>English medium</strong>, while also learning Tamil, my native language, and Hindi.</p>
 
-            rightTitle: "Achievements & Excellence",
+            <p>I was a dedicated student who consistently maintained good academic performance, generally scoring above 60% in my examinations.</p>
+        `,
+
+            rightTitle: "School Milestones 🎓",
             rightContent: `
-                <ul>
-                    <li>CGPA: 8.56 / 10</li>
-                    <li>Percentage: 85.6%</li>
-                    <li>Distinction holder</li>
-                    <li>Completed my degree without any backlogs</li>
-                </ul>
+            <p>📖 <strong>10th Standard – 94%</strong></p>
+            <p>I performed well across my subjects and achieved 94%, making it one of my significant academic milestones.</p>
 
-                <p>Four years of learning, challenges and growth — successfully completed!</p>
-            `
+            <p>📖 <strong>12th Standard – 72.2%</strong></p>
+            <p>The COVID-19 pandemic brought unexpected changes to my regular classroom learning. Despite those challenges, I continued my studies and successfully completed my higher secondary education with 72.2%.</p>
+        `,
         },
-
         {
-            leftTitle: "My School Days 📚",
+            leftTitle: "My Journey into Technology 🎓",
             leftContent: `
-                <p><strong>12th Standard</strong></p>
-                <p>Sneha Deepam Matric Hr. Sec. School</p>
-                <p>June 2021 – March 2022</p>
-                <p>Percentage: 72.2%</p>
-            `,
+            <p>In 2022, I began a new chapter by choosing <strong>Bachelor of Technology in Information Technology</strong> at Global Institute of Engineering and Technology, Ranipet.</p>
 
-            rightTitle: "Where It All Started",
+            <p>At that time, Information Technology was a growing field that attracted my interest in computers, programming and emerging technologies.</p>
+
+            <p>Throughout my four-year undergraduate journey (2022–2026), I developed knowledge in programming, database management, web technologies and other areas of computer science.</p>
+         `,
+
+            rightTitle: "Academic Achievements 🎓",
             rightContent: `
-                <p><strong>10th Standard</strong></p>
-                <p>Sneha Deepam Matric Hr. Sec. School</p>
-                <p>June 2019 – March 2020</p>
-                <p>Percentage: 94%</p>
+              <ul>
+                <li>CGPA: <strong>8.56 / 10</strong></li>
+                <li>Equivalent Percentage: <strong>85.6%</strong></li>
+                <li><strong>First Class with Distinction</strong></li>
+                <li>Successfully completed the degree without any backlogs.</li>
+            </ul>
 
-                <p>Every journey has a beginning, and these were my first academic chapters!</p>
-            `
+            <p>From my first steps in school to graduating with distinction, every stage has contributed to my academic growth and shaped my interest in technology.</p>
+        `
         }
-
     ],
-
 
     activities: [
 
         {
-            leftTitle: "Beyond the Classroom 🎤",
+            leftTitle: "My Artistic World 🎨",
             leftContent: `
-                <p>College was never just about attending lectures and completing assignments!</p>
+            <p>Art has always been one of my favourite ways to express creativity through realistic drawings, paintings and pencil sketches.</p>
 
-                <p>I actively participated in hackathons and technical events, where I explored ideas, collaborated with friends and learned from different experiences.</p>
-            `,
+            <p>I participated in several school and external drawing competitions.</p>
 
-            rightTitle: "Presentations & Recognition",
+            <p>🏆 Secured <strong>2nd Place</strong> in the World Diabetes Day Drawing Competition conducted by CMC, receiving a shield, medal and certificate.</p>
+        `,
+
+            rightTitle: "Dance, Sports & Culture 💃",
             rightContent: `
-                <p>I presented technical ideas alongside my friends at different colleges.</p>
+            <p><strong>Classical Dance</strong></p>
+            <p>I trained in Bharatanatyam and completed my formal dance training in 8th standard.</p>
 
-                <p>I enjoyed explaining concepts, presenting PowerPoint slides and communicating ideas confidently in English.</p>
+            <p><strong>Sports & Athletics 🏃</strong></p>
+            <p>Participated in triple jump, long jump and relay races, securing <strong>3rd Place</strong> in the 3 × 400m relay. I often ran the final leg for my team.</p>
 
-                <p>These experiences helped me develop my public speaking and presentation skills.</p>
-            `
+            <p><strong>Cultural Activities 🌸</strong></p>
+            <p>Actively participated in various cultural programmes and school activities.</p>
+        `
         },
 
         {
-            leftTitle: "My Symposium Experience 🌸",
+            leftTitle: "Beyond the Classroom 🎤",
             leftContent: `
-                <p>During my third semester, I had the opportunity to conduct a college symposium.</p>
+            <p>I actively participated in college hackathons and technical events, exploring new ideas and collaborating with friends.</p>
 
-                <p>I helped guide participants and supported them in presenting their PowerPoint presentations.</p>
-            `,
+            <p>During my third semester, I helped organize and conduct a college symposium, coordinating events and guiding participants during their presentations.</p>
+        `,
 
-            rightTitle: "Skills I Discovered",
+            rightTitle: "Presentations & Leadership ✨",
             rightContent: `
-                <ul>
-                    <li>Communication</li>
-                    <li>Leadership</li>
-                    <li>Teamwork</li>
-                    <li>Public speaking</li>
-                    <li>Presentation and explanation skills</li>
-                </ul>
+            <p>I presented technical topics alongside my friends at different colleges, explaining concepts through PowerPoint presentations in English.</p>
 
-                <p>I discovered that sharing knowledge can be just as exciting as learning it!</p>
-            `
+            <p>These experiences helped me develop:</p>
+
+            <ul>
+                <li>Communication</li>
+                <li>Leadership</li>
+                <li>Teamwork</li>
+                <li>Public Speaking</li>
+                <li>Presentation Skills</li>
+            </ul>
+
+            <p>I enjoy sharing knowledge, presenting ideas and working with people.</p>
+        `
         }
 
     ],
+
 
 
     coding: [
 
         {
             leftTitle: "The Beginning of Coding 💻",
-            leftContent: `
-                <p>My interest in programming started after my second semester.</p>
+            leftContent: ` 
+            <p> My interest in programming started after my second semester. </p>
 
-                <p>A teacher made coding so interesting that I began exploring programming beyond my classroom lessons.</p>
+    <p> A teacher made coding so interesting that I began exploring programming beyond my classroom lessons. </p>
 
-                <p>That experience encouraged me to explore different IT career paths.</p>
-            `,
+    <p> That experience encouraged me to explore different IT career paths. </p>
+    `,
 
             rightTitle: "Choosing Development",
-            rightContent: `
-                <p>After researching different opportunities, I decided to begin my journey with Full Stack Development.</p>
+            rightContent: ` <p> After researching different opportunities,
+    I decided to begin my journey with Full Stack Development. </p>
 
-                <p>I explored Java, HTML, CSS, JavaScript, databases and how frontend and backend technologies work together.</p>
+    <p> I explored Java,
+    HTML,
+    CSS,
+    JavaScript,
+    databases and how frontend and backend technologies work together. </p>
 
-                <p>One line of code at a time, my curiosity became a practical skill!</p>
-            `
+    <p> One line of code at a time,
+    my curiosity became a practical skill! </p>
+    `
         },
 
         {
             leftTitle: "My Internship Experience",
-            leftContent: `
-                <p><strong>Full Stack Development in Java</strong></p>
+            leftContent: ` 
+            <p> <strong> Full Stack Development in Java </strong></p>
 
-                <p>TechVolt Software Pvt. Ltd., Coimbatore</p>
+    <p> TechVolt Software Pvt.Ltd.,
+    Coimbatore </p>
 
-                <p>February 2026 – May 2026</p>
-            `,
+    <p> February 2026– May 2026 </p>
+    `,
 
             rightTitle: "What I Developed",
-            rightContent: `
-                <p>I worked on a Java-based Food Delivery Application.</p>
+            rightContent: ` <p> I worked on a Java - based Food Delivery Application. </p>
 
-                <ul>
-                    <li>Admin module</li>
-                    <li>Customer module</li>
-                    <li>Hotel management module</li>
-                    <li>Java Servlets</li>
-                    <li>MySQL integration</li>
-                </ul>
+    <ul>
+    <li> Admin module </li> 
+    <li> Customer module </li> 
+    <li> Hotel management module </li> 
+    <li> Java Servlets </li> 
+    <li> MySQL integration </li> 
+    </ul>
 
-                <p>This experience helped me understand real-world application development.</p>
-            `
+    <p> This experience helped me understand real - world application development. </p>
+    `
         }
 
     ],
@@ -305,44 +319,49 @@ const storyBooks = {
 
         {
             leftTitle: "Discovering AI & ML 🤖",
-            leftContent: `
-                <p>As technology continued evolving, I became fascinated by Artificial Intelligence and Machine Learning.</p>
+            leftContent: ` 
+            <p> As technology continued evolving,
+    I became fascinated by Artificial Intelligence and Machine Learning. </p>
 
-                <p>I realised that technology is not only about writing code manually, but also about creating intelligent solutions that make work easier and more efficient.</p>
-            `,
+    <p> I realised that technology is not only about writing code manually,
+    but also about creating intelligent solutions that make work easier and more efficient. </p>
+    `,
 
             rightTitle: "Exploring Machine Learning",
-            rightContent: `
-                <p>I started learning Machine Learning with Python and exploring data preprocessing, analysis and machine learning fundamentals.</p>
+            rightContent: ` <p> I started learning Machine Learning with Python and exploring data preprocessing,
+    analysis and machine learning fundamentals. </p>
 
-                <p><strong>My internship:</strong></p>
+    <p> <strong> My internship: </strong></p >
 
-                <p>GradTwin Service Pvt. Ltd., Chennai</p>
+        <p> GradTwin Service Pvt.Ltd.,
+    Chennai </p>
 
-                <p>July 2026 – September 2026</p>
-            `
+    <p> July 2026– September 2026 </p>
+    `
         },
 
         {
             leftTitle: "Combining My Skills",
-            leftContent: `
-                <p>My next goal is to combine my Full Stack Development knowledge with Machine Learning.</p>
+            leftContent: ` 
+            <p> My next goal is to combine my Full Stack Development knowledge with Machine Learning. </p>
 
-                <p>I am exploring how these technologies can work together to build useful, practical applications.</p>
-            `,
+    <p> I am exploring how these technologies can work together to build useful,
+    practical applications. </p>
+    `,
 
             rightTitle: "My Technical Direction",
             rightContent: `
-                <ul>
-                    <li>Python programming</li>
-                    <li>Machine Learning</li>
-                    <li>Data Analytics</li>
-                    <li>Full Stack Development</li>
-                    <li>Real-world applications</li>
-                </ul>
+            <ul>
+    <li> Python programming </li> 
+    <li> Machine Learning </li> 
+    <li> Data Analytics </li> 
+    <li> Full Stack Development </li> 
+    <li> Real - world applications </li> 
+    </ul>
 
-                <p>My learning journey is still growing, and I am excited about what comes next!</p>
-            `
+    <p> My learning journey is still growing,
+    and I am excited about what comes next! </p>
+    `
         }
 
     ],
@@ -352,43 +371,50 @@ const storyBooks = {
 
         {
             leftTitle: "A Connection to Agriculture 🌱",
-            leftContent: `
-                <p>Coming from an agricultural family, agriculture has always been close to my heart.</p>
+            leftContent: ` 
+            <p> Coming from an agricultural family,
+    agriculture has always been close to my heart. </p>
 
-                <p>I have seen how technology could help make agricultural activities more efficient and accessible.</p>
+    <p> I have seen how technology could help make agricultural activities more efficient and accessible. </p>
 
-                <p>This inspired me to explore the connection between IT and agriculture.</p>
-            `,
+    <p> This inspired me to explore the connection between IT and agriculture. </p>
+    `,
 
             rightTitle: "Smart AgriHub",
-            rightContent: `
-                <p><strong>Smart AgriHub – The Great Crop Escape</strong></p>
+            rightContent: ` 
+            <p> <strong> Smart AgriHub– The Great Crop Escape </strong></p>
 
-                <p>An individual project developed using Python, HTML, CSS and JavaScript.</p>
+    <p> An individual project developed using Python,
+    HTML,
+    CSS and JavaScript. </p>
 
-                <ul>
-                    <li>Crop recommendations</li>
-                    <li>Crop analytics</li>
-                    <li>Resource tracking</li>
-                    <li>Agricultural advisory</li>
-                </ul>
-            `
+    <ul>
+    <li> Crop recommendations </li> 
+    <li> Crop analytics </li> 
+    <li> Resource tracking </li> 
+    <li> Agricultural advisory </li> 
+    </ul>
+    `
         },
 
         {
             leftTitle: "Technology Without Borders",
-            leftContent: `
-                <p>I believe technology should not be restricted to one particular field.</p>
+            leftContent: ` 
+    <p> I believe technology should not be restricted to one particular field. </p>
 
-                <p>Machine Learning and software development can be explored in agriculture, healthcare, aviation and many other areas.</p>
-            `,
+    <p> Machine Learning and software development can be explored in agriculture,
+    healthcare,
+    aviation and many other areas. </p>
+    `,
 
             rightTitle: "My Bigger Goal",
-            rightContent: `
-                <p>I want to use my IT knowledge to understand real-world problems and develop practical solutions that can help people.</p>
+            rightContent: ` 
+    <p> I want to use my IT knowledge to understand real - world problems and develop practical solutions that can help people. </p>
 
-                <p>For me, innovation means turning what I learn into something useful!</p>
-            `
+    
+    <p> For me,
+    innovation means turning what I learn into something useful! </p>
+    `
         }
 
     ],
@@ -398,36 +424,43 @@ const storyBooks = {
 
         {
             leftTitle: "My Next Chapter 🇯🇵",
-            leftContent: `
-                <p>One of my biggest academic goals is to pursue a Master's degree in Japan.</p>
+            leftContent: ` 
+    <p> One of my biggest academic goals is to pursue a Master 's degree in Japan.</p>
 
-                <p>I am interested in Japan because of its technological innovation, research environment and opportunities for international students.</p>
-            `,
+    <p> I am interested in Japan because of its technological innovation,
+    research environment and opportunities
+    for international students. </p>
+    `,
 
             rightTitle: "Exploring Universities",
             rightContent: `
-                <p>I have been actively researching Japanese universities, exploring Master's programmes and studying professors' research interests.</p>
+             <p> I have been actively researching Japanese universities,
+    exploring Master 's programmes and studying professors'
+    research interests. </p>
 
-                <p>I am also reaching out to professors whose research aligns with my interests.</p>
-            `
+    <p> I am also reaching out to professors whose research aligns with my interests. </p>
+    `
         },
 
         {
             leftTitle: "My Research Aspirations 🌸",
-            leftContent: `
-                <p>I am particularly interested in Machine Learning and Smart Agriculture.</p>
+            leftContent: ` 
+            <p> I am particularly interested in Machine Learning and Smart Agriculture. </p>
 
-                <p>I hope to strengthen my technical knowledge, research abilities and problem-solving skills through postgraduate study.</p>
-            `,
+    <p> I hope to strengthen my technical knowledge,
+    research abilities and problem - solving skills through postgraduate study. </p>
+    `,
 
             rightTitle: "The Dream Ahead",
-            rightContent: `
-                <p>I am working towards securing a fully funded scholarship opportunity so I can focus wholeheartedly on learning and research.</p>
+            rightContent: ` 
+            <p> I am working towards securing a fully funded scholarship opportunity so I can focus wholeheartedly on learning and research. </p>
 
-                <p>I may still have many things to learn, but I bring curiosity, dedication and the courage to ask questions.</p>
+    <p> I may still have many things to learn,
+    but I bring curiosity,
+    dedication and the courage to ask questions. </p>
 
-                <p><strong>My next chapter begins in Japan. また会いましょう! 🌸</strong></p>
-            `
+    <p> <strong > My next chapter begins in Japan.また会いましょう!🌸 </strong></p>
+    `
         }
 
     ]
@@ -508,8 +541,7 @@ function displayBookPages() {
 
     rightNumber.textContent = String(currentSpread * 2 + 2).padStart(2, "0");
 
-    pageStatus.textContent =
-        `Spread ${currentSpread + 1} / ${currentBook.length}`;
+    pageStatus.textContent = `Spread ${currentSpread + 1 } / ${currentBook.length}`;
 
     previousButton.disabled = currentSpread === 0;
 
